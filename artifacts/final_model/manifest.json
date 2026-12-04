@@ -1,0 +1,17 @@
+{
+  "dataset_sha256": "1ee3235bfe5ab8176ff02d8df4e72dc38fcc473672b12a11ddc42dc69f618601",
+  "code_sha256": "5d4ae2f47bc87c06eb4fc3d8a4f3f9384669bd79272e77b4318739015b4d51c8",
+  "model": "gpt-5.6-luna",
+  "mode": "model",
+  "repeats": 3,
+  "systems": [
+    "baseline",
+    "agent",
+    "solver"
+  ],
+  "unique_tasks": 200,
+  "scope": "Benchmark v3: 190 free-text chat tasks (EN/ZH) + 10 form tasks on frozen synthetic evidence. Systems: agent (model intake + tool loop), baseline (one direct model call), solver = fixed pipeline (model intake + rule routing + deterministic planner). Does not measure live web retrieval.",
+  "human_gold_review": "pending",
+  "reasoning_effort": "low",
+  "latency_definition": "Per-task wall time excluding executor queue; concurrent load, not a controlled provider speed comparison."
+}

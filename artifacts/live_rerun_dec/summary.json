@@ -1,0 +1,24 @@
+{
+ "date": "2026-11-30",
+ "tasks": 20,
+ "auto_passes": 19,
+ "price_checked_passes": 16,
+ "plans_returned": 18,
+ "stops": 60,
+ "stops_price_correct": 56,
+ "mean_seconds": 77.5,
+ "mean_model_calls": 28.6,
+ "mean_input_tokens": 235233,
+ "mean_output_tokens": 2850,
+ "mean_external_requests": 25.5,
+ "failures": {
+  "L04-art-3d-500": "no plan found",
+  "L05-history": "Seattle Art Museum $0.0: Dec 4 is not a free day; adult advance ticket $29.99",
+  "L07-walk4": "Seattle Art Museum $0.0: Dec 4 is not a free day; adult advance ticket $29.99",
+  "L13-short-day": "Seattle Aquarium $5.0: adult tickets cost far more than $5; Seattle Art Museum $0.0: Dec 4 is not a free day; adult advance ticket $29.99"
+ },
+ "notes": [
+  "Dates moved to Dec 3-6 (default start Dec 3); L11/L14 start Dec 5 and L12 starts Dec 4 so the NWS 7-day forecast covers them, because Open-Meteo returned HTTP 429 to the server.",
+  "Seconds are wall time between job start and completion, polled every 4 s."
+ ]
+}

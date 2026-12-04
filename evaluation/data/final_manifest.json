@@ -1,0 +1,8 @@
+{
+  "version": 3,
+  "tasks": 200,
+  "sha256": "1ee3235bfe5ab8176ff02d8df4e72dc38fcc473672b12a11ddc42dc69f618601",
+  "scope": "Frozen synthetic evidence. 190 free-text chat tasks (about 25% Chinese, venues named by name) and 10 form submissions: 108 first-turn plans, 42 multi-turn follow-ups, 20 lookups, 10 unanswerable, 10 clarifications (other cities or unsupported trip lengths), 10 missing-evidence form cases. Gold outcomes are inherited unchanged from the verified v2 set.",
+  "human_review": "pending",
+  "origin": "Checked deterministic template variants and regression cases; not organic user traffic."
+}

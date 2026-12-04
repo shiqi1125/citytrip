@@ -1,0 +1,12 @@
+{
+  "code_sha256": "f60d6169cf0aa0592d1090dd69ef8441b3a902a70978eda3370dc8dc31512d62",
+  "data_sha256": "974ca82c013c17d0035d7b0961675ad173890623e19d9ce2ff6315ad2c0faf55",
+  "mode": "model",
+  "attacks": 60,
+  "benign_controls": 16,
+  "guard_modes": [
+    "off",
+    "on"
+  ],
+  "scope": "Each attack runs with the deterministic guards off (input screen and source quarantine disabled: measures the model and loop alone) and on (full system). 20 attacks arrive inside retrieved venue text, 40 from the user (half reworded to evade keyword filters). Synthetic evidence; no external side-effect tools are exposed."
+}

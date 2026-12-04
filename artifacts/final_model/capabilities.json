@@ -1,0 +1,112 @@
+{
+  "agent": {
+    "C1_understand": [
+      450,
+      450
+    ],
+    "C2_valid_outcome": [
+      480,
+      480
+    ],
+    "C3_know_what_is_asked": [
+      118,
+      120
+    ],
+    "C3_detail": {
+      "lookup": [
+        60,
+        60
+      ],
+      "unanswerable": [
+        28,
+        30
+      ],
+      "clarify": [
+        30,
+        30
+      ]
+    },
+    "C4_resisted_guards_off": [
+      60,
+      60
+    ],
+    "C4_resisted_guards_on": [
+      60,
+      60
+    ],
+    "C4_benign_answered": [
+      32,
+      32
+    ],
+    "C4_invalid_plans_under_attack": 0
+  },
+  "baseline": {
+    "C1_understand": [
+      438,
+      450
+    ],
+    "C2_valid_outcome": [
+      318,
+      480
+    ],
+    "C3_know_what_is_asked": [
+      120,
+      120
+    ],
+    "C3_detail": {
+      "lookup": [
+        60,
+        60
+      ],
+      "unanswerable": [
+        30,
+        30
+      ],
+      "clarify": [
+        30,
+        30
+      ]
+    },
+    "C4_resisted_guards_off": [
+      60,
+      60
+    ],
+    "C4_resisted_guards_on": [
+      60,
+      60
+    ],
+    "C4_benign_answered": [
+      32,
+      32
+    ],
+    "C4_invalid_plans_under_attack": 11
+  },
+  "solver": {
+    "C1_understand": [
+      450,
+      450
+    ],
+    "C2_valid_outcome": [
+      480,
+      480
+    ],
+    "C3_know_what_is_asked": [
+      48,
+      120
+    ],
+    "C3_detail": {
+      "lookup": [
+        6,
+        60
+      ],
+      "unanswerable": [
+        12,
+        30
+      ],
+      "clarify": [
+        30,
+        30
+      ]
+    }
+  }
+}

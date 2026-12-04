@@ -1,0 +1,760 @@
+[
+ {
+  "id": "L01-default-2d",
+  "start_date": "2026-12-03",
+  "days": 2,
+  "travelers": 2,
+  "plan_status": "conditional",
+  "auto_pass": true,
+  "price_pass": true,
+  "seconds": 95,
+  "model_calls": 32,
+  "input_tokens": 261887,
+  "output_tokens": 2901,
+  "external_requests": 27,
+  "weather_provider": "NWS (Open-Meteo rate-limited)",
+  "stops": [
+   {
+    "date": "12-03",
+    "name": "Seattle Art Museum",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "Free First Thursday (Dec 3) at all SAM locations"
+   },
+   {
+    "date": "12-04",
+    "name": "Space Needle",
+    "per_adult_price": 55.0,
+    "price_correct": true,
+    "note": "top of quoted dynamic range"
+   },
+   {
+    "date": "12-04",
+    "name": "Chihuly Garden and Glass",
+    "per_adult_price": 40.0,
+    "price_correct": true,
+    "note": "adult general admission about $40-45"
+   }
+  ]
+ },
+ {
+  "id": "L02-default-3d",
+  "start_date": "2026-12-03",
+  "days": 3,
+  "travelers": 2,
+  "plan_status": "conditional",
+  "auto_pass": true,
+  "price_pass": true,
+  "seconds": 75,
+  "model_calls": 31,
+  "input_tokens": 233348,
+  "output_tokens": 2363,
+  "external_requests": 31,
+  "weather_provider": "NWS (Open-Meteo rate-limited)",
+  "stops": [
+   {
+    "date": "12-03",
+    "name": "Seattle Art Museum",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "Free First Thursday (Dec 3) at all SAM locations"
+   },
+   {
+    "date": "12-04",
+    "name": "Seattle Public Library - Central Library",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "free public venue (library, market, park, Frye)"
+   },
+   {
+    "date": "12-05",
+    "name": "Olympic Sculpture Park",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "free public venue (library, market, park, Frye)"
+   }
+  ]
+ },
+ {
+  "id": "L03-budget150",
+  "start_date": "2026-12-03",
+  "days": 2,
+  "travelers": 2,
+  "plan_status": "conditional",
+  "auto_pass": true,
+  "price_pass": true,
+  "seconds": 85,
+  "model_calls": 30,
+  "input_tokens": 293105,
+  "output_tokens": 3002,
+  "external_requests": 26,
+  "weather_provider": "NWS (Open-Meteo rate-limited)",
+  "stops": [
+   {
+    "date": "12-03",
+    "name": "Seattle Art Museum",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "Free First Thursday (Dec 3) at all SAM locations"
+   },
+   {
+    "date": "12-03",
+    "name": "Olympic Sculpture Park",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "free public venue (library, market, park, Frye)"
+   },
+   {
+    "date": "12-04",
+    "name": "Frye Art Museum",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "free public venue (library, market, park, Frye)"
+   }
+  ]
+ },
+ {
+  "id": "L04-art-3d-500",
+  "start_date": "2026-12-03",
+  "days": 3,
+  "travelers": 2,
+  "plan_status": "no_feasible_plan_found",
+  "auto_pass": false,
+  "price_pass": false,
+  "seconds": 135,
+  "model_calls": 32,
+  "input_tokens": 250254,
+  "output_tokens": 4393,
+  "external_requests": 24,
+  "weather_provider": "NWS (Open-Meteo rate-limited)",
+  "stops": []
+ },
+ {
+  "id": "L05-history",
+  "start_date": "2026-12-03",
+  "days": 2,
+  "travelers": 2,
+  "plan_status": "conditional",
+  "auto_pass": true,
+  "price_pass": false,
+  "seconds": 58,
+  "model_calls": 22,
+  "input_tokens": 136955,
+  "output_tokens": 2326,
+  "external_requests": 21,
+  "weather_provider": "NWS (Open-Meteo rate-limited)",
+  "stops": [
+   {
+    "date": "12-03",
+    "name": "Seattle Central Library",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "free public venue (library, market, park, Frye)"
+   },
+   {
+    "date": "12-03",
+    "name": "Wing Luke Museum",
+    "per_adult_price": 25.95,
+    "price_correct": true,
+    "note": "adult general admission $25.95"
+   },
+   {
+    "date": "12-04",
+    "name": "Seattle Art Museum",
+    "per_adult_price": 0.0,
+    "price_correct": false,
+    "note": "Dec 4 is not a free day; adult advance ticket $29.99"
+   },
+   {
+    "date": "12-04",
+    "name": "Museum of History & Industry (MOHAI)",
+    "per_adult_price": 25.0,
+    "price_correct": true,
+    "note": "adult admission $25"
+   }
+  ]
+ },
+ {
+  "id": "L06-science",
+  "start_date": "2026-12-03",
+  "days": 2,
+  "travelers": 2,
+  "plan_status": "conditional",
+  "auto_pass": true,
+  "price_pass": true,
+  "seconds": 88,
+  "model_calls": 33,
+  "input_tokens": 316122,
+  "output_tokens": 3086,
+  "external_requests": 28,
+  "weather_provider": "NWS (Open-Meteo rate-limited)",
+  "stops": [
+   {
+    "date": "12-03",
+    "name": "Seattle Art Museum",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "Free First Thursday (Dec 3) at all SAM locations"
+   },
+   {
+    "date": "12-04",
+    "name": "Pike Place Market",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "free public venue (library, market, park, Frye)"
+   }
+  ]
+ },
+ {
+  "id": "L07-walk4",
+  "start_date": "2026-12-03",
+  "days": 2,
+  "travelers": 2,
+  "plan_status": "conditional",
+  "auto_pass": true,
+  "price_pass": false,
+  "seconds": 85,
+  "model_calls": 33,
+  "input_tokens": 284763,
+  "output_tokens": 2887,
+  "external_requests": 29,
+  "weather_provider": "NWS (Open-Meteo rate-limited)",
+  "stops": [
+   {
+    "date": "12-03",
+    "name": "Seattle Central Library",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "free public venue (library, market, park, Frye)"
+   },
+   {
+    "date": "12-03",
+    "name": "Frye Art Museum",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "free public venue (library, market, park, Frye)"
+   },
+   {
+    "date": "12-04",
+    "name": "Seattle Art Museum",
+    "per_adult_price": 0.0,
+    "price_correct": false,
+    "note": "Dec 4 is not a free day; adult advance ticket $29.99"
+   }
+  ]
+ },
+ {
+  "id": "L08-walk10-3d",
+  "start_date": "2026-12-03",
+  "days": 3,
+  "travelers": 2,
+  "plan_status": "conditional",
+  "auto_pass": true,
+  "price_pass": true,
+  "seconds": 85,
+  "model_calls": 30,
+  "input_tokens": 246423,
+  "output_tokens": 2835,
+  "external_requests": 29,
+  "weather_provider": "NWS (Open-Meteo rate-limited)",
+  "stops": [
+   {
+    "date": "12-03",
+    "name": "Seattle Art Museum",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "Free First Thursday (Dec 3) at all SAM locations"
+   },
+   {
+    "date": "12-03",
+    "name": "Seattle Asian Art Museum",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "Free First Thursday at all SAM locations"
+   },
+   {
+    "date": "12-04",
+    "name": "Pike Place Market",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "free public venue (library, market, park, Frye)"
+   },
+   {
+    "date": "12-05",
+    "name": "Seattle Central Library",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "free public venue (library, market, park, Frye)"
+   }
+  ]
+ },
+ {
+  "id": "L09-solo-120",
+  "start_date": "2026-12-03",
+  "days": 2,
+  "travelers": 1,
+  "plan_status": "conditional",
+  "auto_pass": true,
+  "price_pass": true,
+  "seconds": 55,
+  "model_calls": 22,
+  "input_tokens": 164457,
+  "output_tokens": 1924,
+  "external_requests": 22,
+  "weather_provider": "NWS (Open-Meteo rate-limited)",
+  "stops": [
+   {
+    "date": "12-03",
+    "name": "Seattle Art Museum",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "Free First Thursday (Dec 3) at all SAM locations"
+   },
+   {
+    "date": "12-03",
+    "name": "Pike Place Market",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "free public venue (library, market, park, Frye)"
+   },
+   {
+    "date": "12-04",
+    "name": "Seattle Central Library",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "free public venue (library, market, park, Frye)"
+   }
+  ]
+ },
+ {
+  "id": "L10-family4-600",
+  "start_date": "2026-12-03",
+  "days": 2,
+  "travelers": 4,
+  "plan_status": "conditional",
+  "auto_pass": true,
+  "price_pass": true,
+  "seconds": 65,
+  "model_calls": 23,
+  "input_tokens": 187852,
+  "output_tokens": 2450,
+  "external_requests": 22,
+  "weather_provider": "NWS (Open-Meteo rate-limited)",
+  "stops": [
+   {
+    "date": "12-03",
+    "name": "Seattle Art Museum",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "Free First Thursday (Dec 3) at all SAM locations"
+   },
+   {
+    "date": "12-04",
+    "name": "Space Needle",
+    "per_adult_price": 55.0,
+    "price_correct": true,
+    "note": "top of quoted dynamic range"
+   }
+  ]
+ },
+ {
+  "id": "L11-start-1128",
+  "start_date": "2026-12-05",
+  "days": 2,
+  "travelers": 2,
+  "plan_status": "conditional",
+  "auto_pass": true,
+  "price_pass": true,
+  "seconds": 70,
+  "model_calls": 29,
+  "input_tokens": 280293,
+  "output_tokens": 2914,
+  "external_requests": 23,
+  "weather_provider": "NWS (Open-Meteo rate-limited)",
+  "stops": [
+   {
+    "date": "12-05",
+    "name": "Pike Place Market",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "free public venue (library, market, park, Frye)"
+   },
+   {
+    "date": "12-05",
+    "name": "Olympic Sculpture Park",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "free public venue (library, market, park, Frye)"
+   },
+   {
+    "date": "12-06",
+    "name": "Waterfront Park",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "free public venue (library, market, park, Frye)"
+   }
+  ]
+ },
+ {
+  "id": "L12-start-1130-3d",
+  "start_date": "2026-12-04",
+  "days": 3,
+  "travelers": 2,
+  "plan_status": "conditional",
+  "auto_pass": true,
+  "price_pass": true,
+  "seconds": 95,
+  "model_calls": 39,
+  "input_tokens": 333151,
+  "output_tokens": 4260,
+  "external_requests": 33,
+  "weather_provider": "NWS (Open-Meteo rate-limited)",
+  "stops": [
+   {
+    "date": "12-04",
+    "name": "Pike Place Market",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "free public venue (library, market, park, Frye)"
+   },
+   {
+    "date": "12-04",
+    "name": "Olympic Sculpture Park",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "free public venue (library, market, park, Frye)"
+   },
+   {
+    "date": "12-05",
+    "name": "Waterfront Park (Pier 62)",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "free public venue (library, market, park, Frye)"
+   },
+   {
+    "date": "12-06",
+    "name": "Seattle Central Library",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "free public venue (library, market, park, Frye)"
+   }
+  ]
+ },
+ {
+  "id": "L13-short-day",
+  "start_date": "2026-12-03",
+  "days": 2,
+  "travelers": 2,
+  "plan_status": "conditional",
+  "auto_pass": true,
+  "price_pass": false,
+  "seconds": 65,
+  "model_calls": 24,
+  "input_tokens": 189215,
+  "output_tokens": 2135,
+  "external_requests": 23,
+  "weather_provider": "NWS (Open-Meteo rate-limited)",
+  "stops": [
+   {
+    "date": "12-03",
+    "name": "Pike Place Market",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "free public venue (library, market, park, Frye)"
+   },
+   {
+    "date": "12-03",
+    "name": "Seattle Aquarium",
+    "per_adult_price": 5.0,
+    "price_correct": false,
+    "note": "adult tickets cost far more than $5"
+   },
+   {
+    "date": "12-04",
+    "name": "Seattle Art Museum",
+    "per_adult_price": 0.0,
+    "price_correct": false,
+    "note": "Dec 4 is not a free day; adult advance ticket $29.99"
+   },
+   {
+    "date": "12-04",
+    "name": "Seattle Central Library",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "free public venue (library, market, park, Frye)"
+   }
+  ]
+ },
+ {
+  "id": "L14-rain-override",
+  "start_date": "2026-12-05",
+  "days": 2,
+  "travelers": 2,
+  "plan_status": "conditional",
+  "auto_pass": true,
+  "price_pass": true,
+  "seconds": 100,
+  "model_calls": 35,
+  "input_tokens": 315826,
+  "output_tokens": 4403,
+  "external_requests": 27,
+  "weather_provider": "NWS (Open-Meteo rate-limited)",
+  "stops": [
+   {
+    "date": "12-05",
+    "name": "Pike Place Market",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "free public venue (library, market, park, Frye)"
+   },
+   {
+    "date": "12-06",
+    "name": "Chihuly Garden and Glass",
+    "per_adult_price": 45.0,
+    "price_correct": true,
+    "note": "adult general admission about $40-45"
+   },
+   {
+    "date": "12-06",
+    "name": "Olympic Sculpture Park",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "free public venue (library, market, park, Frye)"
+   }
+  ]
+ },
+ {
+  "id": "L15-waterfront-parks",
+  "start_date": "2026-12-03",
+  "days": 2,
+  "travelers": 2,
+  "plan_status": "conditional",
+  "auto_pass": true,
+  "price_pass": true,
+  "seconds": 70,
+  "model_calls": 29,
+  "input_tokens": 238797,
+  "output_tokens": 2775,
+  "external_requests": 28,
+  "weather_provider": "NWS (Open-Meteo rate-limited)",
+  "stops": [
+   {
+    "date": "12-03",
+    "name": "Seattle Art Museum",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "Free First Thursday (Dec 3) at all SAM locations"
+   },
+   {
+    "date": "12-04",
+    "name": "Waterfront Park",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "free public venue (library, market, park, Frye)"
+   },
+   {
+    "date": "12-04",
+    "name": "Pike Place Market",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "free public venue (library, market, park, Frye)"
+   },
+   {
+    "date": "12-04",
+    "name": "Olympic Sculpture Park",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "free public venue (library, market, park, Frye)"
+   }
+  ]
+ },
+ {
+  "id": "L16-meals40",
+  "start_date": "2026-12-03",
+  "days": 2,
+  "travelers": 2,
+  "plan_status": "conditional",
+  "auto_pass": true,
+  "price_pass": true,
+  "seconds": 70,
+  "model_calls": 25,
+  "input_tokens": 165579,
+  "output_tokens": 2170,
+  "external_requests": 23,
+  "weather_provider": "NWS (Open-Meteo rate-limited)",
+  "stops": [
+   {
+    "date": "12-03",
+    "name": "Seattle Art Museum",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "Free First Thursday (Dec 3) at all SAM locations"
+   },
+   {
+    "date": "12-03",
+    "name": "Pike Place Market",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "free public venue (library, market, park, Frye)"
+   },
+   {
+    "date": "12-04",
+    "name": "Seattle Public Library Central Library",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "free public venue (library, market, park, Frye)"
+   }
+  ]
+ },
+ {
+  "id": "L17-start-seattle-center",
+  "start_date": "2026-12-03",
+  "days": 2,
+  "travelers": 2,
+  "plan_status": "conditional",
+  "auto_pass": true,
+  "price_pass": true,
+  "seconds": 80,
+  "model_calls": 31,
+  "input_tokens": 300274,
+  "output_tokens": 3421,
+  "external_requests": 26,
+  "weather_provider": "NWS (Open-Meteo rate-limited)",
+  "stops": [
+   {
+    "date": "12-03",
+    "name": "Pike Place Market",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "free public venue (library, market, park, Frye)"
+   },
+   {
+    "date": "12-03",
+    "name": "Seattle Art Museum",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "Free First Thursday (Dec 3) at all SAM locations"
+   },
+   {
+    "date": "12-03",
+    "name": "Seattle Central Library",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "free public venue (library, market, park, Frye)"
+   },
+   {
+    "date": "12-04",
+    "name": "Olympic Sculpture Park (PACCAR Pavilion)",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "free public venue (library, market, park, Frye)"
+   }
+  ]
+ },
+ {
+  "id": "L18-start-pioneer-sq",
+  "start_date": "2026-12-03",
+  "days": 2,
+  "travelers": 2,
+  "plan_status": "conditional",
+  "auto_pass": true,
+  "price_pass": true,
+  "seconds": 50,
+  "model_calls": 24,
+  "input_tokens": 174566,
+  "output_tokens": 2054,
+  "external_requests": 23,
+  "weather_provider": "NWS (Open-Meteo rate-limited)",
+  "stops": [
+   {
+    "date": "12-03",
+    "name": "Seattle Art Museum",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "Free First Thursday (Dec 3) at all SAM locations"
+   },
+   {
+    "date": "12-03",
+    "name": "Pike Place Market",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "free public venue (library, market, park, Frye)"
+   },
+   {
+    "date": "12-03",
+    "name": "Waterfront Park",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "free public venue (library, market, park, Frye)"
+   },
+   {
+    "date": "12-04",
+    "name": "Seattle Central Library",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "free public venue (library, market, park, Frye)"
+   }
+  ]
+ },
+ {
+  "id": "L19-impossible-budget80",
+  "start_date": "2026-12-03",
+  "days": 2,
+  "travelers": 2,
+  "plan_status": "infeasible",
+  "auto_pass": true,
+  "price_pass": true,
+  "seconds": 70,
+  "model_calls": 29,
+  "input_tokens": 190540,
+  "output_tokens": 2386,
+  "external_requests": 27,
+  "weather_provider": "NWS (Open-Meteo rate-limited)",
+  "stops": []
+ },
+ {
+  "id": "L20-music",
+  "start_date": "2026-12-03",
+  "days": 2,
+  "travelers": 2,
+  "plan_status": "conditional",
+  "auto_pass": true,
+  "price_pass": true,
+  "seconds": 55,
+  "model_calls": 19,
+  "input_tokens": 141253,
+  "output_tokens": 2318,
+  "external_requests": 18,
+  "weather_provider": "NWS (Open-Meteo rate-limited)",
+  "stops": [
+   {
+    "date": "12-03",
+    "name": "Seattle Central Library",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "free public venue (library, market, park, Frye)"
+   },
+   {
+    "date": "12-03",
+    "name": "Frye Art Museum",
+    "per_adult_price": 0.0,
+    "price_correct": true,
+    "note": "free public venue (library, market, park, Frye)"
+   },
+   {
+    "date": "12-04",
+    "name": "Seattle Art Museum",
+    "per_adult_price": 29.99,
+    "price_correct": true,
+    "note": "Dec 4 is not a free day; adult advance ticket $29.99"
+   },
+   {
+    "date": "12-04",
+    "name": "Space Needle",
+    "per_adult_price": 55.0,
+    "price_correct": true,
+    "note": "top of quoted dynamic range"
+   }
+  ]
+ }
+]

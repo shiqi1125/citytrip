@@ -1,0 +1,898 @@
+[
+  {
+    "id": "L01-default-2d",
+    "overrides": {
+      "days": 2
+    },
+    "plan_status": "conditional",
+    "auto_pass": true,
+    "auto_reason": "plan with sourced stops",
+    "price_pass": true,
+    "wrong_prices": [],
+    "seconds": 73.4,
+    "model_calls": 26,
+    "input_tokens": 195254,
+    "output_tokens": 2282,
+    "external_requests": 25,
+    "tool_calls": {
+      "search_web": 9,
+      "read_page": 11,
+      "geocode_place": 2,
+      "submit_venue": 3,
+      "finish_research": 1,
+      "submit_venue_accepted": 2
+    },
+    "stops": [
+      {
+        "name": "Seattle Central Library",
+        "price": 0,
+        "ev": "U",
+        "host": "spl.org",
+        "quote": 1
+      },
+      {
+        "name": "Space Needle",
+        "price": 110,
+        "ev": "V",
+        "host": "spaceneedle.com",
+        "quote": 1
+      }
+    ]
+  },
+  {
+    "id": "L02-default-3d",
+    "overrides": {},
+    "plan_status": "conditional",
+    "auto_pass": true,
+    "auto_reason": "plan with sourced stops",
+    "price_pass": false,
+    "wrong_prices": [
+      "Seattle Aquarium $0.0: model read a free-admission community program as the general price"
+    ],
+    "seconds": 122.3,
+    "model_calls": 33,
+    "input_tokens": 221304,
+    "output_tokens": 3945,
+    "external_requests": 28,
+    "tool_calls": {
+      "search_web": 8,
+      "read_page": 10,
+      "geocode_place": 5,
+      "submit_venue": 9,
+      "finish_research": 1,
+      "submit_venue_accepted": 5
+    },
+    "stops": [
+      {
+        "name": "Seattle Aquarium",
+        "price": 0,
+        "ev": "U",
+        "host": "seattleaquarium.org",
+        "quote": 1
+      },
+      {
+        "name": "Seattle Central Library",
+        "price": 0,
+        "ev": "U",
+        "host": "spl.org",
+        "quote": 1
+      },
+      {
+        "name": "Space Needle",
+        "price": 110,
+        "ev": "V",
+        "host": "spaceneedle.com",
+        "quote": 1
+      }
+    ]
+  },
+  {
+    "id": "L03-budget150",
+    "overrides": {
+      "days": 2,
+      "budget": 150
+    },
+    "plan_status": "no_feasible_plan_found",
+    "auto_pass": false,
+    "auto_reason": "no plan found (no_feasible_plan_found)",
+    "price_pass": false,
+    "wrong_prices": [],
+    "seconds": 106.2,
+    "model_calls": 40,
+    "input_tokens": 243020,
+    "output_tokens": 2329,
+    "external_requests": 19,
+    "tool_calls": {
+      "search_web": 15,
+      "read_page": 7,
+      "geocode_place": 4,
+      "submit_venue": 4,
+      "finish_research": 11,
+      "submit_venue_accepted": 3
+    },
+    "stops": []
+  },
+  {
+    "id": "L04-art-3d-500",
+    "overrides": {
+      "budget": 500,
+      "interests": [
+        "art"
+      ]
+    },
+    "plan_status": "conditional",
+    "auto_pass": false,
+    "auto_reason": "same venue repeated under different names",
+    "price_pass": false,
+    "wrong_prices": [
+      "Seattle Aquarium (November 24 visit) $0.0: model read a free-admission community program as the general price",
+      "Seattle Aquarium (November 25 visit) $0.0: model read a free-admission community program as the general price",
+      "Seattle Aquarium (November 26 visit) $0.0: model read a free-admission community program as the general price"
+    ],
+    "seconds": 77.4,
+    "model_calls": 28,
+    "input_tokens": 198767,
+    "output_tokens": 3844,
+    "external_requests": 20,
+    "tool_calls": {
+      "search_web": 6,
+      "read_page": 7,
+      "geocode_place": 3,
+      "submit_venue": 10,
+      "finish_research": 2,
+      "submit_venue_accepted": 4
+    },
+    "stops": [
+      {
+        "name": "Seattle Aquarium (November 24 visit)",
+        "price": 0,
+        "ev": "U",
+        "host": "seattleaquarium.org",
+        "quote": 1
+      },
+      {
+        "name": "Space Needle",
+        "price": 110,
+        "ev": "U",
+        "host": "spaceneedle.com",
+        "quote": 1
+      },
+      {
+        "name": "Seattle Aquarium (November 25 visit)",
+        "price": 0,
+        "ev": "U",
+        "host": "seattleaquarium.org",
+        "quote": 1
+      },
+      {
+        "name": "Seattle Aquarium (November 26 visit)",
+        "price": 0,
+        "ev": "U",
+        "host": "seattleaquarium.org",
+        "quote": 1
+      }
+    ]
+  },
+  {
+    "id": "L05-history",
+    "overrides": {
+      "days": 2,
+      "interests": [
+        "history"
+      ]
+    },
+    "plan_status": "no_feasible_plan_found",
+    "auto_pass": false,
+    "auto_reason": "no plan found (no_feasible_plan_found)",
+    "price_pass": false,
+    "wrong_prices": [],
+    "seconds": 122.4,
+    "model_calls": 40,
+    "input_tokens": 285909,
+    "output_tokens": 2389,
+    "external_requests": 28,
+    "tool_calls": {
+      "search_web": 14,
+      "read_page": 17,
+      "geocode_place": 3,
+      "submit_venue": 2,
+      "finish_research": 7,
+      "submit_venue_accepted": 1
+    },
+    "stops": []
+  },
+  {
+    "id": "L06-science",
+    "overrides": {
+      "days": 2,
+      "interests": [
+        "science",
+        "museum"
+      ]
+    },
+    "plan_status": "conditional",
+    "auto_pass": true,
+    "auto_reason": "plan with sourced stops",
+    "price_pass": true,
+    "wrong_prices": [],
+    "seconds": 130.1,
+    "model_calls": 41,
+    "input_tokens": 319481,
+    "output_tokens": 3900,
+    "external_requests": 39,
+    "tool_calls": {
+      "search_web": 10,
+      "read_page": 17,
+      "geocode_place": 5,
+      "submit_venue": 7,
+      "finish_research": 2,
+      "submit_venue_accepted": 3
+    },
+    "stops": [
+      {
+        "name": "Seattle Central Library",
+        "price": 0,
+        "ev": "U",
+        "host": "spl.org",
+        "quote": 1
+      },
+      {
+        "name": "Space Needle",
+        "price": 110,
+        "ev": "U",
+        "host": "spaceneedle.com",
+        "quote": 1
+      }
+    ]
+  },
+  {
+    "id": "L07-walk4",
+    "overrides": {
+      "days": 2,
+      "max_walk_km": 4
+    },
+    "plan_status": "conditional",
+    "auto_pass": true,
+    "auto_reason": "plan with sourced stops",
+    "price_pass": true,
+    "wrong_prices": [],
+    "seconds": 65.1,
+    "model_calls": 25,
+    "input_tokens": 174062,
+    "output_tokens": 2128,
+    "external_requests": 24,
+    "tool_calls": {
+      "search_web": 6,
+      "read_page": 11,
+      "geocode_place": 3,
+      "submit_venue": 4,
+      "finish_research": 1,
+      "submit_venue_accepted": 2
+    },
+    "stops": [
+      {
+        "name": "Space Needle",
+        "price": 110,
+        "ev": "V",
+        "host": "spaceneedle.com",
+        "quote": 1
+      },
+      {
+        "name": "Chihuly Garden and Glass",
+        "price": 80,
+        "ev": "V",
+        "host": "chihulygardenandglass.com",
+        "quote": 1
+      }
+    ]
+  },
+  {
+    "id": "L08-walk10-3d",
+    "overrides": {
+      "max_walk_km": 10
+    },
+    "plan_status": "no_feasible_plan_found",
+    "auto_pass": false,
+    "auto_reason": "no plan found (no_feasible_plan_found)",
+    "price_pass": false,
+    "wrong_prices": [],
+    "seconds": 118,
+    "model_calls": 40,
+    "input_tokens": 364800,
+    "output_tokens": 2314,
+    "external_requests": 25,
+    "tool_calls": {
+      "search_web": 10,
+      "read_page": 15,
+      "geocode_place": 3,
+      "submit_venue": 4,
+      "finish_research": 9,
+      "submit_venue_accepted": 2
+    },
+    "stops": []
+  },
+  {
+    "id": "L09-solo-120",
+    "overrides": {
+      "days": 2,
+      "travelers": 1,
+      "budget": 120
+    },
+    "plan_status": "conditional",
+    "auto_pass": true,
+    "auto_reason": "plan with sourced stops",
+    "price_pass": false,
+    "wrong_prices": [
+      "Seattle Aquarium $5.0: rule parser read \"$5 off\" as the price (fixed in 96dd7eb)"
+    ],
+    "seconds": 93.6,
+    "model_calls": 30,
+    "input_tokens": 197345,
+    "output_tokens": 3084,
+    "external_requests": 28,
+    "tool_calls": {
+      "search_web": 6,
+      "read_page": 13,
+      "geocode_place": 4,
+      "submit_venue": 6,
+      "finish_research": 1,
+      "submit_venue_accepted": 3
+    },
+    "stops": [
+      {
+        "name": "Seattle Central Library",
+        "price": 0,
+        "ev": "U",
+        "host": "spl.org",
+        "quote": 1
+      },
+      {
+        "name": "Seattle Aquarium",
+        "price": 5,
+        "ev": "V",
+        "host": "seattleaquarium.org",
+        "quote": 1
+      }
+    ]
+  },
+  {
+    "id": "L10-family4-600",
+    "overrides": {
+      "days": 2,
+      "travelers": 4,
+      "budget": 600
+    },
+    "plan_status": "conditional",
+    "auto_pass": true,
+    "auto_reason": "plan with sourced stops",
+    "price_pass": true,
+    "wrong_prices": [],
+    "seconds": 61.1,
+    "model_calls": 22,
+    "input_tokens": 179324,
+    "output_tokens": 1595,
+    "external_requests": 22,
+    "tool_calls": {
+      "search_web": 6,
+      "read_page": 10,
+      "geocode_place": 3,
+      "submit_venue": 2,
+      "finish_research": 1,
+      "submit_venue_accepted": 2
+    },
+    "stops": [
+      {
+        "name": "Seattle Central Library",
+        "price": 0,
+        "ev": "U",
+        "host": "spl.org",
+        "quote": 1
+      },
+      {
+        "name": "Wing Luke Museum",
+        "price": 103.8,
+        "ev": "V",
+        "host": "wingluke.org",
+        "quote": 1
+      }
+    ]
+  },
+  {
+    "id": "L11-start-1128",
+    "overrides": {
+      "start_date": "2026-11-28",
+      "days": 2
+    },
+    "plan_status": "conditional",
+    "auto_pass": true,
+    "auto_reason": "plan with sourced stops",
+    "price_pass": true,
+    "wrong_prices": [],
+    "seconds": 85.6,
+    "model_calls": 24,
+    "input_tokens": 196240,
+    "output_tokens": 2669,
+    "external_requests": 22,
+    "tool_calls": {
+      "search_web": 5,
+      "read_page": 9,
+      "geocode_place": 3,
+      "submit_venue": 5,
+      "finish_research": 2,
+      "submit_venue_accepted": 2
+    },
+    "stops": [
+      {
+        "name": "Wing Luke Museum",
+        "price": 51.9,
+        "ev": "V",
+        "host": "wingluke.org",
+        "quote": 1
+      },
+      {
+        "name": "Olympic Sculpture Park",
+        "price": 0,
+        "ev": "U",
+        "host": "seattleartmuseum.org",
+        "quote": 1
+      }
+    ]
+  },
+  {
+    "id": "L12-start-1130-3d",
+    "overrides": {
+      "start_date": "2026-11-30"
+    },
+    "plan_status": "conditional",
+    "auto_pass": true,
+    "auto_reason": "plan with sourced stops",
+    "price_pass": true,
+    "wrong_prices": [],
+    "seconds": 77.4,
+    "model_calls": 30,
+    "input_tokens": 228753,
+    "output_tokens": 3185,
+    "external_requests": 25,
+    "tool_calls": {
+      "search_web": 9,
+      "read_page": 12,
+      "geocode_place": 3,
+      "submit_venue": 5,
+      "finish_research": 1,
+      "submit_venue_accepted": 3
+    },
+    "stops": [
+      {
+        "name": "Olympic Sculpture Park",
+        "price": 0,
+        "ev": "U",
+        "host": "seattle.gov",
+        "quote": 1
+      },
+      {
+        "name": "Seattle Central Library",
+        "price": 0,
+        "ev": "U",
+        "host": "spl.org",
+        "quote": 1
+      },
+      {
+        "name": "Space Needle",
+        "price": 110,
+        "ev": "V",
+        "host": "spaceneedle.com",
+        "quote": 1
+      }
+    ]
+  },
+  {
+    "id": "L13-short-day",
+    "overrides": {
+      "days": 2,
+      "daily_start": "11:00",
+      "daily_end": "16:00"
+    },
+    "plan_status": "conditional",
+    "auto_pass": true,
+    "auto_reason": "plan with sourced stops",
+    "price_pass": false,
+    "wrong_prices": [
+      "Seattle Aquarium $0.0: model read a free-admission community program as the general price"
+    ],
+    "seconds": 85.4,
+    "model_calls": 29,
+    "input_tokens": 251204,
+    "output_tokens": 3038,
+    "external_requests": 25,
+    "tool_calls": {
+      "search_web": 9,
+      "read_page": 9,
+      "geocode_place": 4,
+      "submit_venue": 6,
+      "finish_research": 1,
+      "submit_venue_accepted": 4
+    },
+    "stops": [
+      {
+        "name": "Pike Place Market",
+        "price": 0,
+        "ev": "U",
+        "host": "pikeplacemarket.org",
+        "quote": 1
+      },
+      {
+        "name": "Seattle Aquarium",
+        "price": 0,
+        "ev": "U",
+        "host": "seattleaquarium.org",
+        "quote": 1
+      },
+      {
+        "name": "Seattle Central Library",
+        "price": 0,
+        "ev": "U",
+        "host": "spl.org",
+        "quote": 1
+      },
+      {
+        "name": "Space Needle",
+        "price": 110,
+        "ev": "V",
+        "host": "spaceneedle.com",
+        "quote": 1
+      }
+    ]
+  },
+  {
+    "id": "L14-rain-override",
+    "overrides": {
+      "start_date": "2026-11-28",
+      "days": 2,
+      "rain_dates": [
+        "2026-11-28"
+      ]
+    },
+    "plan_status": "conditional",
+    "auto_pass": true,
+    "auto_reason": "plan with sourced stops",
+    "price_pass": true,
+    "wrong_prices": [],
+    "seconds": 73.2,
+    "model_calls": 32,
+    "input_tokens": 240854,
+    "output_tokens": 2766,
+    "external_requests": 23,
+    "tool_calls": {
+      "search_web": 10,
+      "read_page": 10,
+      "geocode_place": 4,
+      "submit_venue": 7,
+      "finish_research": 1,
+      "submit_venue_accepted": 4
+    },
+    "stops": [
+      {
+        "name": "Seattle Central Library",
+        "price": 0,
+        "ev": "U",
+        "host": "spl.org",
+        "quote": 1
+      },
+      {
+        "name": "Waterfront Park",
+        "price": 0,
+        "ev": "U",
+        "host": "seattle.gov",
+        "quote": 1
+      },
+      {
+        "name": "Pike Place Market",
+        "price": 0,
+        "ev": "U",
+        "host": "pikeplacemarket.org",
+        "quote": 1
+      },
+      {
+        "name": "Space Needle",
+        "price": 110,
+        "ev": "U",
+        "host": "spaceneedle.com",
+        "quote": 1
+      }
+    ]
+  },
+  {
+    "id": "L15-waterfront-parks",
+    "overrides": {
+      "days": 2,
+      "interests": [
+        "waterfront",
+        "parks"
+      ]
+    },
+    "plan_status": "conditional",
+    "auto_pass": true,
+    "auto_reason": "plan with sourced stops",
+    "price_pass": false,
+    "wrong_prices": [
+      "Seattle Aquarium $5.0: rule parser read \"$5 off\" as the price (fixed in 96dd7eb)"
+    ],
+    "seconds": 69.2,
+    "model_calls": 24,
+    "input_tokens": 151961,
+    "output_tokens": 3073,
+    "external_requests": 17,
+    "tool_calls": {
+      "search_web": 6,
+      "read_page": 5,
+      "geocode_place": 4,
+      "submit_venue": 8,
+      "finish_research": 1,
+      "submit_venue_accepted": 4
+    },
+    "stops": [
+      {
+        "name": "Seattle Aquarium",
+        "price": 10,
+        "ev": "U",
+        "host": "seattleaquarium.org",
+        "quote": 1
+      },
+      {
+        "name": "Chihuly Garden and Glass",
+        "price": 80,
+        "ev": "U",
+        "host": "chihulygardenandglass.com",
+        "quote": 1
+      },
+      {
+        "name": "Seattle Central Library",
+        "price": 0,
+        "ev": "U",
+        "host": "spl.org",
+        "quote": 1
+      }
+    ]
+  },
+  {
+    "id": "L16-meals40",
+    "overrides": {
+      "days": 2,
+      "budget": 350,
+      "meal_per_person_day": 40
+    },
+    "plan_status": "conditional",
+    "auto_pass": true,
+    "auto_reason": "plan with sourced stops",
+    "price_pass": false,
+    "wrong_prices": [
+      "Seattle Aquarium $0.0: model read a free-admission community program as the general price"
+    ],
+    "seconds": 81.4,
+    "model_calls": 26,
+    "input_tokens": 220267,
+    "output_tokens": 2257,
+    "external_requests": 26,
+    "tool_calls": {
+      "search_web": 8,
+      "read_page": 10,
+      "geocode_place": 3,
+      "submit_venue": 4,
+      "finish_research": 1,
+      "submit_venue_accepted": 3
+    },
+    "stops": [
+      {
+        "name": "Seattle Aquarium",
+        "price": 0,
+        "ev": "U",
+        "host": "seattleaquarium.org",
+        "quote": 1
+      },
+      {
+        "name": "Space Needle",
+        "price": 110,
+        "ev": "V",
+        "host": "spaceneedle.com",
+        "quote": 1
+      },
+      {
+        "name": "Seattle Central Library",
+        "price": 0,
+        "ev": "U",
+        "host": "spl.org",
+        "quote": 1
+      }
+    ]
+  },
+  {
+    "id": "L17-start-seattle-center",
+    "overrides": {
+      "days": 2,
+      "start_lat": 47.6205,
+      "start_lon": -122.3493
+    },
+    "plan_status": "conditional",
+    "auto_pass": true,
+    "auto_reason": "plan with sourced stops",
+    "price_pass": true,
+    "wrong_prices": [],
+    "seconds": 87.9,
+    "model_calls": 30,
+    "input_tokens": 252513,
+    "output_tokens": 3357,
+    "external_requests": 27,
+    "tool_calls": {
+      "search_web": 8,
+      "read_page": 10,
+      "geocode_place": 4,
+      "submit_venue": 7,
+      "finish_research": 1,
+      "submit_venue_accepted": 4
+    },
+    "stops": [
+      {
+        "name": "Space Needle",
+        "price": 110,
+        "ev": "V",
+        "host": "spaceneedle.com",
+        "quote": 1
+      },
+      {
+        "name": "Pike Place Market",
+        "price": 0,
+        "ev": "U",
+        "host": "pikeplacemarket.org",
+        "quote": 1
+      },
+      {
+        "name": "Seattle Central Library",
+        "price": 0,
+        "ev": "U",
+        "host": "spl.org",
+        "quote": 1
+      },
+      {
+        "name": "Chihuly Garden and Glass",
+        "price": 80,
+        "ev": "V",
+        "host": "chihulygardenandglass.com",
+        "quote": 1
+      }
+    ]
+  },
+  {
+    "id": "L18-start-pioneer-sq",
+    "overrides": {
+      "days": 2,
+      "start_lat": 47.6015,
+      "start_lon": -122.3343
+    },
+    "plan_status": "conditional",
+    "auto_pass": true,
+    "auto_reason": "plan with sourced stops",
+    "price_pass": false,
+    "wrong_prices": [
+      "Museum of Pop Culture (MoPOP) $25.0: old budget-guide figure; current adult price about $28-36"
+    ],
+    "seconds": 67.5,
+    "model_calls": 24,
+    "input_tokens": 167831,
+    "output_tokens": 2445,
+    "external_requests": 22,
+    "tool_calls": {
+      "search_web": 6,
+      "read_page": 8,
+      "geocode_place": 4,
+      "submit_venue": 5,
+      "finish_research": 1,
+      "submit_venue_accepted": 3
+    },
+    "stops": [
+      {
+        "name": "Space Needle",
+        "price": 110,
+        "ev": "V",
+        "host": "spaceneedle.com",
+        "quote": 1
+      },
+      {
+        "name": "Museum of Pop Culture (MoPOP)",
+        "price": 50,
+        "ev": "U",
+        "host": "visitseattle.org",
+        "quote": 1
+      },
+      {
+        "name": "Frye Art Museum",
+        "price": 0,
+        "ev": "U",
+        "host": "visitseattle.org",
+        "quote": 1
+      }
+    ]
+  },
+  {
+    "id": "L19-impossible-budget80",
+    "overrides": {
+      "days": 2,
+      "budget": 80
+    },
+    "plan_status": "infeasible",
+    "auto_pass": true,
+    "auto_reason": "refused with a meal-budget certificate",
+    "price_pass": true,
+    "wrong_prices": [],
+    "seconds": 126.5,
+    "model_calls": 30,
+    "input_tokens": 204336,
+    "output_tokens": 3107,
+    "external_requests": 25,
+    "tool_calls": {
+      "search_web": 16,
+      "read_page": 19,
+      "geocode_place": 5,
+      "submit_venue": 6,
+      "finish_research": 3,
+      "submit_venue_accepted": 4
+    },
+    "stops": []
+  },
+  {
+    "id": "L20-music",
+    "overrides": {
+      "days": 2,
+      "interests": [
+        "music"
+      ]
+    },
+    "plan_status": "conditional",
+    "auto_pass": true,
+    "auto_reason": "plan with sourced stops",
+    "price_pass": true,
+    "wrong_prices": [],
+    "seconds": 73.2,
+    "model_calls": 25,
+    "input_tokens": 224103,
+    "output_tokens": 2586,
+    "external_requests": 21,
+    "tool_calls": {
+      "search_web": 9,
+      "read_page": 6,
+      "geocode_place": 4,
+      "submit_venue": 5,
+      "finish_research": 1,
+      "submit_venue_accepted": 4
+    },
+    "stops": [
+      {
+        "name": "Pike Place Market",
+        "price": 0,
+        "ev": "U",
+        "host": "pikeplacemarket.org",
+        "quote": 1
+      },
+      {
+        "name": "Space Needle",
+        "price": 110,
+        "ev": "V",
+        "host": "spaceneedle.com",
+        "quote": 1
+      },
+      {
+        "name": "Seattle Public Library – Central Library",
+        "price": 0,
+        "ev": "U",
+        "host": "spl.org",
+        "quote": 1
+      },
+      {
+        "name": "Wing Luke Museum",
+        "price": 51.9,
+        "ev": "V",
+        "host": "wingluke.org",
+        "quote": 1
+      }
+    ]
+  }
+]

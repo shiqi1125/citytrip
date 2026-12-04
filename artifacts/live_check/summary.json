@@ -1,0 +1,55 @@
+{
+  "date": "2026-11-22",
+  "tasks": 20,
+  "auto_passes": 16,
+  "price_checked_passes": 10,
+  "plans_returned": 16,
+  "no_plan_found": [
+    "L03-budget150",
+    "L05-history",
+    "L08-walk10-3d"
+  ],
+  "mean_seconds": 89.8,
+  "p95_seconds": 126.5,
+  "mean_model_calls": 29.9,
+  "mean_input_tokens": 225866,
+  "mean_output_tokens": 2815,
+  "mean_external_requests": 24.6,
+  "tool_calls": {
+    "search_web": 176,
+    "read_page": 216,
+    "geocode_place": 73,
+    "submit_venue": 109,
+    "finish_research": 49,
+    "submit_venue_accepted": 62
+  },
+  "stops": 47,
+  "stops_rule_verified": 15,
+  "stops_quoted_unverified": 32,
+  "stops_price_correct": 38,
+  "distinct_venues": [
+    "Chihuly Garden and Glass",
+    "Frye Art Museum",
+    "Museum of Pop Culture",
+    "Olympic Sculpture Park",
+    "Pike Place Market",
+    "Seattle Aquarium",
+    "Seattle Central Library",
+    "Seattle Public Library – Central Library",
+    "Space Needle",
+    "Waterfront Park",
+    "Wing Luke Museum"
+  ],
+  "failures": {
+    "L02-default-3d": "Seattle Aquarium $0.0: model read a free-admission community program as the general price",
+    "L03-budget150": "no plan found (no_feasible_plan_found)",
+    "L04-art-3d-500": "same venue repeated under different names",
+    "L05-history": "no plan found (no_feasible_plan_found)",
+    "L08-walk10-3d": "no plan found (no_feasible_plan_found)",
+    "L09-solo-120": "Seattle Aquarium $5.0: rule parser read \"$5 off\" as the price (fixed in 96dd7eb)",
+    "L13-short-day": "Seattle Aquarium $0.0: model read a free-admission community program as the general price",
+    "L15-waterfront-parks": "Seattle Aquarium $5.0: rule parser read \"$5 off\" as the price (fixed in 96dd7eb)",
+    "L16-meals40": "Seattle Aquarium $0.0: model read a free-admission community program as the general price",
+    "L18-start-pioneer-sq": "Museum of Pop Culture (MoPOP) $25.0: old budget-guide figure; current adult price about $28-36"
+  }
+}

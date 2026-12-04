@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: citytrip-classroom
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: PUBLIC_ORIGIN
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OPENAI_MODEL
+        value: gpt-5.6-luna
+      - key: TAVILY_API_KEY
+        sync: false
+      - key: ORS_API_KEY
+        sync: false
+      - key: DEMO_ACCESS_CODE
+        sync: false

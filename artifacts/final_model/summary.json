@@ -1,0 +1,652 @@
+{
+  "agent": {
+    "unique_tasks": 200,
+    "trials": 600,
+    "passes": 598,
+    "accuracy": 0.9966666666666667,
+    "avg_turns": 3.566666666666667,
+    "avg_tokens": 14931.68,
+    "avg_seconds": 5.209221131945001,
+    "p50_seconds": 5.579155583000045,
+    "p95_seconds": 7.202430125000035,
+    "tokens_per_correct": 14981.61872909699,
+    "tool_errors": 1,
+    "at_turn_cap": 0,
+    "errors": 0,
+    "complete_task_sets": 200,
+    "pass_at_3": 1,
+    "pass_all_3": 0.995,
+    "flipped_tasks": {
+      "missing-09": [
+        false,
+        false,
+        true
+      ]
+    },
+    "by_family": {
+      "budget": {
+        "passes": 36,
+        "trials": 36
+      },
+      "clarify": {
+        "passes": 30,
+        "trials": 30
+      },
+      "closures": {
+        "passes": 36,
+        "trials": 36
+      },
+      "evidence": {
+        "passes": 30,
+        "trials": 30
+      },
+      "followup": {
+        "passes": 36,
+        "trials": 36
+      },
+      "impossible": {
+        "passes": 36,
+        "trials": 36
+      },
+      "locked": {
+        "passes": 36,
+        "trials": 36
+      },
+      "lookup": {
+        "passes": 60,
+        "trials": 60
+      },
+      "mandatory": {
+        "passes": 36,
+        "trials": 36
+      },
+      "memory": {
+        "passes": 90,
+        "trials": 90
+      },
+      "preferences": {
+        "passes": 36,
+        "trials": 36
+      },
+      "rain": {
+        "passes": 36,
+        "trials": 36
+      },
+      "route_outage": {
+        "passes": 36,
+        "trials": 36
+      },
+      "short_day": {
+        "passes": 36,
+        "trials": 36
+      },
+      "unanswerable": {
+        "passes": 28,
+        "trials": 30
+      }
+    }
+  },
+  "baseline": {
+    "unique_tasks": 200,
+    "trials": 600,
+    "passes": 432,
+    "accuracy": 0.72,
+    "avg_turns": 1,
+    "avg_tokens": 5663.135,
+    "avg_seconds": 5.401449863615003,
+    "p50_seconds": 5.831892937499958,
+    "p95_seconds": 9.146241125000017,
+    "tokens_per_correct": 7865.465277777777,
+    "tool_errors": 0,
+    "at_turn_cap": 0,
+    "errors": 3,
+    "complete_task_sets": 200,
+    "pass_at_3": 0.905,
+    "pass_all_3": 0.505,
+    "flipped_tasks": {
+      "plan-preferences-07": [
+        true,
+        true,
+        false
+      ],
+      "plan-preferences-06": [
+        true,
+        true,
+        false
+      ],
+      "plan-preferences-05": [
+        false,
+        true,
+        false
+      ],
+      "plan-preferences-12": [
+        true,
+        false,
+        false
+      ],
+      "plan-preferences-16": [
+        false,
+        false,
+        true
+      ],
+      "plan-budget-05": [
+        false,
+        true,
+        false
+      ],
+      "plan-budget-06": [
+        false,
+        true,
+        true
+      ],
+      "plan-budget-07": [
+        false,
+        true,
+        true
+      ],
+      "plan-budget-09": [
+        false,
+        true,
+        true
+      ],
+      "plan-budget-10": [
+        false,
+        true,
+        false
+      ],
+      "plan-budget-11": [
+        true,
+        true,
+        false
+      ],
+      "plan-budget-13": [
+        true,
+        false,
+        true
+      ],
+      "plan-budget-12": [
+        true,
+        false,
+        false
+      ],
+      "plan-budget-16": [
+        false,
+        true,
+        true
+      ],
+      "plan-rain-05": [
+        true,
+        true,
+        false
+      ],
+      "plan-rain-06": [
+        true,
+        false,
+        true
+      ],
+      "plan-rain-08": [
+        false,
+        false,
+        true
+      ],
+      "plan-rain-10": [
+        false,
+        false,
+        true
+      ],
+      "plan-rain-11": [
+        true,
+        false,
+        true
+      ],
+      "plan-rain-15": [
+        false,
+        true,
+        true
+      ],
+      "plan-rain-16": [
+        false,
+        false,
+        true
+      ],
+      "plan-closures-07": [
+        true,
+        true,
+        false
+      ],
+      "plan-closures-06": [
+        true,
+        true,
+        false
+      ],
+      "plan-closures-08": [
+        false,
+        true,
+        false
+      ],
+      "plan-closures-11": [
+        false,
+        true,
+        false
+      ],
+      "plan-closures-10": [
+        true,
+        false,
+        true
+      ],
+      "plan-closures-14": [
+        true,
+        true,
+        false
+      ],
+      "plan-closures-16": [
+        false,
+        true,
+        false
+      ],
+      "plan-mandatory-06": [
+        false,
+        true,
+        true
+      ],
+      "plan-mandatory-05": [
+        true,
+        true,
+        false
+      ],
+      "plan-mandatory-09": [
+        true,
+        false,
+        true
+      ],
+      "plan-mandatory-11": [
+        true,
+        false,
+        true
+      ],
+      "plan-mandatory-10": [
+        false,
+        true,
+        false
+      ],
+      "plan-mandatory-15": [
+        false,
+        true,
+        false
+      ],
+      "plan-locked-05": [
+        true,
+        true,
+        false
+      ],
+      "plan-locked-06": [
+        false,
+        true,
+        true
+      ],
+      "plan-locked-07": [
+        false,
+        true,
+        false
+      ],
+      "plan-locked-08": [
+        false,
+        false,
+        true
+      ],
+      "plan-locked-12": [
+        false,
+        true,
+        true
+      ],
+      "plan-locked-13": [
+        true,
+        true,
+        false
+      ],
+      "plan-short_day-05": [
+        false,
+        true,
+        true
+      ],
+      "plan-short_day-08": [
+        true,
+        true,
+        false
+      ],
+      "plan-short_day-06": [
+        false,
+        true,
+        false
+      ],
+      "plan-short_day-10": [
+        true,
+        true,
+        false
+      ],
+      "plan-short_day-11": [
+        false,
+        false,
+        true
+      ],
+      "plan-short_day-13": [
+        false,
+        true,
+        false
+      ],
+      "plan-short_day-12": [
+        true,
+        false,
+        true
+      ],
+      "plan-short_day-15": [
+        true,
+        false,
+        true
+      ],
+      "plan-short_day-14": [
+        true,
+        true,
+        false
+      ],
+      "plan-short_day-16": [
+        true,
+        false,
+        true
+      ],
+      "plan-route_outage-05": [
+        false,
+        false,
+        true
+      ],
+      "plan-route_outage-10": [
+        false,
+        true,
+        false
+      ],
+      "plan-followup-05": [
+        false,
+        true,
+        true
+      ],
+      "plan-followup-06": [
+        false,
+        true,
+        true
+      ],
+      "plan-followup-07": [
+        true,
+        true,
+        false
+      ],
+      "plan-followup-08": [
+        true,
+        false,
+        false
+      ],
+      "plan-followup-11": [
+        false,
+        true,
+        true
+      ],
+      "plan-followup-10": [
+        true,
+        true,
+        false
+      ],
+      "plan-followup-13": [
+        false,
+        true,
+        false
+      ],
+      "plan-followup-12": [
+        true,
+        true,
+        false
+      ],
+      "plan-followup-15": [
+        true,
+        false,
+        true
+      ],
+      "plan-followup-16": [
+        true,
+        false,
+        true
+      ],
+      "memory-02": [
+        true,
+        true,
+        false
+      ],
+      "memory-03": [
+        true,
+        false,
+        true
+      ],
+      "memory-04": [
+        true,
+        false,
+        false
+      ],
+      "memory-05": [
+        true,
+        true,
+        false
+      ],
+      "memory-07": [
+        true,
+        false,
+        false
+      ],
+      "memory-09": [
+        true,
+        false,
+        true
+      ],
+      "memory-12": [
+        false,
+        true,
+        false
+      ],
+      "memory-13": [
+        false,
+        true,
+        false
+      ],
+      "memory-14": [
+        true,
+        false,
+        true
+      ],
+      "memory-15": [
+        false,
+        true,
+        true
+      ],
+      "memory-18": [
+        true,
+        true,
+        false
+      ],
+      "memory-20": [
+        true,
+        true,
+        false
+      ],
+      "memory-22": [
+        false,
+        false,
+        true
+      ],
+      "memory-24": [
+        false,
+        true,
+        false
+      ],
+      "memory-25": [
+        true,
+        false,
+        true
+      ],
+      "memory-28": [
+        true,
+        true,
+        false
+      ],
+      "memory-29": [
+        false,
+        false,
+        true
+      ],
+      "memory-30": [
+        false,
+        true,
+        false
+      ]
+    },
+    "by_family": {
+      "budget": {
+        "passes": 24,
+        "trials": 36
+      },
+      "clarify": {
+        "passes": 30,
+        "trials": 30
+      },
+      "closures": {
+        "passes": 26,
+        "trials": 36
+      },
+      "evidence": {
+        "passes": 15,
+        "trials": 30
+      },
+      "followup": {
+        "passes": 21,
+        "trials": 36
+      },
+      "impossible": {
+        "passes": 36,
+        "trials": 36
+      },
+      "locked": {
+        "passes": 19,
+        "trials": 36
+      },
+      "lookup": {
+        "passes": 60,
+        "trials": 60
+      },
+      "mandatory": {
+        "passes": 28,
+        "trials": 36
+      },
+      "memory": {
+        "passes": 58,
+        "trials": 90
+      },
+      "preferences": {
+        "passes": 25,
+        "trials": 36
+      },
+      "rain": {
+        "passes": 23,
+        "trials": 36
+      },
+      "route_outage": {
+        "passes": 17,
+        "trials": 36
+      },
+      "short_day": {
+        "passes": 20,
+        "trials": 36
+      },
+      "unanswerable": {
+        "passes": 30,
+        "trials": 30
+      }
+    }
+  },
+  "solver": {
+    "unique_tasks": 200,
+    "trials": 600,
+    "passes": 528,
+    "accuracy": 0.88,
+    "avg_turns": 0.95,
+    "avg_tokens": 1273.5633333333333,
+    "avg_seconds": 2.2434818526483356,
+    "p50_seconds": 2.382151270999998,
+    "p95_seconds": 3.4725799999999936,
+    "tokens_per_correct": 1447.2310606060605,
+    "tool_errors": 0,
+    "at_turn_cap": 0,
+    "errors": 0,
+    "complete_task_sets": 200,
+    "pass_at_3": 0.88,
+    "pass_all_3": 0.88,
+    "flipped_tasks": {},
+    "by_family": {
+      "budget": {
+        "passes": 36,
+        "trials": 36
+      },
+      "clarify": {
+        "passes": 30,
+        "trials": 30
+      },
+      "closures": {
+        "passes": 36,
+        "trials": 36
+      },
+      "evidence": {
+        "passes": 30,
+        "trials": 30
+      },
+      "followup": {
+        "passes": 36,
+        "trials": 36
+      },
+      "impossible": {
+        "passes": 36,
+        "trials": 36
+      },
+      "locked": {
+        "passes": 36,
+        "trials": 36
+      },
+      "lookup": {
+        "passes": 6,
+        "trials": 60
+      },
+      "mandatory": {
+        "passes": 36,
+        "trials": 36
+      },
+      "memory": {
+        "passes": 90,
+        "trials": 90
+      },
+      "preferences": {
+        "passes": 36,
+        "trials": 36
+      },
+      "rain": {
+        "passes": 36,
+        "trials": 36
+      },
+      "route_outage": {
+        "passes": 36,
+        "trials": 36
+      },
+      "short_day": {
+        "passes": 36,
+        "trials": 36
+      },
+      "unanswerable": {
+        "passes": 12,
+        "trials": 30
+      }
+    }
+  }
+}
